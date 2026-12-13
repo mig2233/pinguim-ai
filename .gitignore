@@ -1,0 +1,120 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+.tox/
+nox/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+*.suo
+*.user
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Pinguim AI specific
+models/vosk-model-pt/
+models/*.zip
+*.log
+memory.db
+memory.db-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# Ollama models (muito grandes)
+*.gguf
+*.bin
+
+# Audio temp files
+*.wav
+*.mp3
+*.ogg
+temp_audio_*
+
+# Installer artifacts
+PinguimAI_Instalador.ps1
+Iniciar_Pinguim_AI.bat
+*.exe
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE specific
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Coverage
+.coverage
+coverage.xml
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Black
+.blimp/
+
+# Pytest
+.pytest_cache/
+
+# UV
+uv.lock
+
+# Cargo (se usar Rust)
+Cargo.lock
+target/
