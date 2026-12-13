@@ -74,9 +74,7 @@ memory.db-journal
 *.ogg
 temp_audio_*
 
-# Installer artifacts
-PinguimAI_Instalador.ps1
-Iniciar_Pinguim_AI.bat
+# Installer artifacts (keep installers, ignore compiled exe)
 *.exe
 
 # Environment files
