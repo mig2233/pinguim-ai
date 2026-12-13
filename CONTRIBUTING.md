@@ -14,7 +14,7 @@ git clone https://github.com/SEU-USUARIO/pinguim-ai.git
 cd pinguim-ai
 
 # 3. Adicione upstream (repositório original)
-git remote add upstream https://github.com/morluto/pinguim-ai.git
+git remote add upstream https://github.com/mig2233/pinguim-ai.git
 ```
 
 ### 2. Ambiente de Desenvolvimento
@@ -333,8 +333,7 @@ Todos os contribuidores aparecem no [README](../../README.md#-créditos) e no [C
 
 - 💬 [Discussions](../../discussions) - Perguntas gerais
 - 🐛 [Issues](../../issues) - Bugs e features
-- 📧 Email: pinguim-ai@exemplo.com
-
+- 
 ---
 
 > **Dica:** Comece com issues marcadas `good-first-issue`! 🌱

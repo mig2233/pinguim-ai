@@ -230,14 +230,6 @@ MIT License - Use, modifique, distribua livremente.
 
 ---
 
-## 📞 Suporte
-
-- 🐛 **Bugs**: [Abra uma Issue](../../issues)
-- 💡 **Ideias**: [Discussions](../../discussions)
-- 📧 **Email**: pinguim-ai@exemplo.com
-
----
-
 <div align="center">
 
 **Feito com ❤️ para quem quer IA privada, gratuita e no controle do usuário**

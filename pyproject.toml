@@ -10,10 +10,10 @@ readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [
-    {name = "Pinguim AI Contributors", email = "pinguim-ai@exemplo.com"}
+    {name = "Pinguim AI Contributors"}
 ]
 maintainers = [
-    {name = "Pinguim AI Team", email = "pinguim-ai@exemplo.com"}
+    {name = "Pinguim AI Team"}
 ]
 keywords = [
     "voice-assistant",
@@ -76,11 +76,11 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/morluto/pinguim-ai"
-Repository = "https://github.com/morluto/pinguim-ai"
-Issues = "https://github.com/morluto/pinguim-ai/issues"
-Documentation = "https://github.com/morluto/pinguim-ai/wiki"
-Changelog = "https://github.com/morluto/pinguim-ai/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/mig2233/pinguim-ai"
+Repository = "https://github.com/mig2233/pinguim-ai"
+Issues = "https://github.com/mig2233/pinguim-ai/issues"
+Documentation = "https://github.com/mig2233/pinguim-ai/wiki"
+Changelog = "https://github.com/mig2233/pinguim-ai/blob/main/CHANGELOG.md"
 
 [project.entry-points]
 console_scripts = [
