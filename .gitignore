@@ -116,3 +116,6 @@ uv.lock
 # Cargo (se usar Rust)
 Cargo.lock
 target/
+
+# Temp test files
+*test_tkinter.py
